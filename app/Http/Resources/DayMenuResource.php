@@ -16,7 +16,7 @@ class DayMenuResource extends JsonResource
     {
         return [
             'name' => $this->name,
-            'user_id' => $this->user->name,
+            'user' => $this->user->name . " " . $this->user->last_name,
             'sandi_recipe' => $this->sandi_recipe,
             "type" => $this->type ?? "diario",
             "recipes"        => $this->recipes,
