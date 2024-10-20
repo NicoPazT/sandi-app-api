@@ -31,12 +31,20 @@ class ApiMenuSeeder extends Seeder
                 "***REMOVED***"
             ],
             [
-                "***REMOVED***",
-                "***REMOVED***"
+                "36be0ae6",
+                "812b4692cbfba8ca77410921c0d29bea"
             ],
             [
-                "***REMOVED***",
-                "***REMOVED***"
+                "bc2419e8",
+                "37d381e462fe6118168b95915b51ac35"
+            ],
+            [
+                "c71a1471",
+                "b1b3462cb0c0a306aff14e4932d5a84d"
+            ],
+            [
+                "ecdfe56e",
+                "4b2c6e940893b987ca1a70c7e43e63eb"
             ]
         ];
 
