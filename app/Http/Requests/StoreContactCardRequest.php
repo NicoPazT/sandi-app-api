@@ -27,7 +27,6 @@ class StoreContactCardRequest extends FormRequest
             'address' => ['required', 'string'],
             'slogan' => ['nullable', 'string'],
             'specialties' => ['nullable', 'string'],
-            'experiences' => ['nullable', 'array'],
             'description' => ['required', 'string'],
         ];
     }
