@@ -18,3 +18,8 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Archivos de entorno y cuentas con valores reales (no versionar)
+.env*
+!.env.example
+cuentas.md
